@@ -1,0 +1,1 @@
+move_towards_point(oplayer.x,oplayer.y+50,10)
